@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portofolio</title>
+
+    <style>
+        /* PENGATURAN DASAR */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f8ff;
+            color: #26364b;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #3189e8;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #c9e5ff;
+        }
+
+        /* PROFIL UTAMA */
+        .hero {
+            background-color: #d4eaff;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .hero img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center 20%;
+            border: 5px solid white;
+        }
+
+        .hero h1 {
+            color: #17599e;
+            margin: 15px 0 8px;
+        }
+
+        .hero p {
+            color: #53718f;
+            margin-bottom: 20px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #3189e8;
+            color: white;
+            padding: 11px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            background-color: #17599e;
+        }
+
+        /* JUDUL SECTION */
+        .judul {
+            text-align: center;
+            color: #17599e;
+            margin-bottom: 30px;
+            font-size: 25px;
+        }
+
+        /* ABOUT ME */
+        .about {
+            padding: 50px 8%;
+        }
+
+        .about-container {
+            display: flex;
+            gap: 25px;
+        }
+
+        .about-box {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            flex: 1;
+            box-shadow: 0 3px 12px #d5e5f5;
+        }
+
+        .about-box h3 {
+            color: #3189e8;
+            margin-bottom: 12px;
+        }
+
+        .about-box p {
+            line-height: 1.7;
+            color: #61758b;
+        }
+
+        /* MY PROJECTS */
+        .projects {
+            background-color: #d4eaff;
+            padding: 50px 8%;
+        }
+
+        .project-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            width: 33.33%;
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 3px 12px #b8d5ef;
+        }
+
+        .card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            color: #17599e;
+            margin: 12px;
+        }
+
+        .card p {
+            color: #65778b;
+            font-size: 14px;
+            padding: 0 15px 20px;
+            line-height: 1.5;
+        }
+
+        /* CONTACT */
+        .contact {
+            padding: 50px 8%;
+        }
+
+        .contact form {
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .contact label {
+            display: block;
+            margin: 15px 0 7px;
+            color: #3189e8;
+            font-weight: bold;
+        }
+
+        .contact input,
+        .contact textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #c5d9ed;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        .contact textarea {
+            height: 110px;
+            resize: vertical;
+        }
+
+        .contact button {
+            margin-top: 18px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #3189e8;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        /* RESPONSIVE UNTUK HP */
+        @media screen and (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 6px;
+                font-size: 12px;
+            }
+
+            .about-container,
+            .project-container {
+                flex-direction: column;
+            }
+
+            .card {
+                width: 100%;
+            }
+
+            .about,
+            .projects,
+            .contact {
+                padding: 35px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">My Portofolio</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- PROFIL -->
+    <section class="hero" id="home">
+
+        <img src="gambar_grace.jpeg"
+             alt="Foto Profil">
+
+        <h1>Halo, Saya Grace!</h1>
+
+        <p>Mahasiswa | Web Designer | Creative Thinker</p>
+
+        <a href="#about" class="button">Kenali Saya</a>
+
+    </section>
+
+
+    <!-- ABOUT ME -->
+    <section class="about" id="about">
+
+        <h2 class="judul">About Me</h2>
+
+        <div class="about-container">
+
+            <div class="about-box">
+                <h3>Siapa Saya?</h3>
+
+                <p>
+                    Saya adalah seorang mahasiswa yang memiliki
+                    ketertarikan dalam bidang teknologi dan desain.
+                    Saya senang mempelajari hal baru serta
+                    mengembangkan kemampuan diri.
+                </p>
+            </div>
+
+            <div class="about-box">
+                <h3>Keahlian Saya</h3>
+
+                <p>
+                    Saya memiliki ketertarikan dalam HTML, CSS,
+                    desain website, kreativitas, dan kerja sama tim.
+                    Saya terus belajar untuk menghasilkan karya
+                    digital yang menarik.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MY PROJECTS -->
+    <section class="projects" id="projects">
+
+        <h2 class="judul">My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600"
+                     alt="Website Design">
+
+                <h3>Website Design</h3>
+
+                <p>
+                    Membuat tampilan website yang modern,
+                    sederhana, dan menarik.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600"
+                     alt="Creative Design">
+
+                <h3>Creative Design</h3>
+
+                <p>
+                    Mengembangkan kreativitas melalui
+                    desain visual dan perpaduan warna.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600"
+                     alt="Digital Project">
+
+                <h3>Digital Project</h3>
+
+                <p>
+                    Membuat karya digital yang bermanfaat
+                    dengan ide-ide kreatif.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2 class="judul">Contact Me</h2>
+
+        <form onsubmit="kirimPesan(event)">
+
+            <label for="nama">Nama Lengkap</label>
+
+            <input type="text" id="nama"
+                   placeholder="Masukkan nama Anda" required>
+
+
+            <label for="email">Email</label>
+
+            <input type="email" id="email"
+                   placeholder="Masukkan email Anda" required>
+
+
+            <label for="pesan">Pesan</label>
+
+            <textarea id="pesan"
+                      placeholder="Tuliskan pesan Anda..."
+                      required></textarea>
+
+
+            <button type="submit" class="button">
+                Kirim Pesan
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 My Portofolio All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function kirimPesan(event) {
+
+            event.preventDefault();
+
+            alert("Terima kasih! Pesan Anda berhasil diisi.");
+
+            event.target.reset();
+
+        }
+
+    </script>
+
+</body>
+</html>
